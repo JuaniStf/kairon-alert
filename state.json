@@ -2,12 +2,6 @@
   "initialized": true,
   "products": [
     {
-      "id": "382621441",
-      "name": "GUITARRA ELECTRICA SAMICK AVION AV-1 GREG BENNETT *USADO*",
-      "price": "$369.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-samick-avion-av-1-greg-bennett-usado-1ev03/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "382621307",
       "name": "GUITARRA ELECTRICA JAY TURSER TELECASTER JT-LT-RW *USADO*",
       "price": "$409.000,00",
@@ -72,6 +66,12 @@
       "name": "PEDAL TC ELECTRONIC WIRETAP RIFF RECORDER *USADO*",
       "price": "$126.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/pedal-tc-electronic-wiretap-riff-recorder-usado-1ag1g/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "375422434",
+      "name": "CONTROLADOR MIDI G-LAB GSC-3 *USADO*",
+      "price": "$367.500,00",
+      "url": "https://www.kaironmusic.com.ar/productos/controlador-midi-g-lab-gsc-3-usado-h5xay/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
