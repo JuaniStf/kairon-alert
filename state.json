@@ -2,12 +2,6 @@
   "initialized": true,
   "products": [
     {
-      "id": "382621307",
-      "name": "GUITARRA ELECTRICA JAY TURSER TELECASTER JT-LT-RW *USADO*",
-      "price": "$409.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-jay-turser-telecaster-jt-lt-rw-usado-9phsg/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "382599463",
       "name": "GUITARRA ELECTROACUSTICA PARKER P8EN - EVENT SERIES *USADO*",
       "price": "$1.200.000,00",
@@ -72,6 +66,12 @@
       "name": "CONTROLADOR MIDI G-LAB GSC-3 *USADO*",
       "price": "$367.500,00",
       "url": "https://www.kaironmusic.com.ar/productos/controlador-midi-g-lab-gsc-3-usado-h5xay/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "376184362",
+      "name": "Guitarra Electrica Jet Guitars JT300 PKR Telecaster *USADO*",
+      "price": "$387.450,00",
+      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-jet-guitars-jt300-pkr-telecaster-usado-56vfj/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
