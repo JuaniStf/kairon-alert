@@ -14,12 +14,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-boss-metal-core-ml-2-usado-8ccng/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "386953250",
-      "name": "PEDAL JOYO NOISE GATE *USADO*",
-      "price": "$26.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedal-joyo-noise-gate-usado-m9ev1/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "386952030",
       "name": "PEDAL DE DISTORSION MOOER SOLO *USADO*",
       "price": "$54.000,00",
@@ -44,12 +38,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/amplificador-de-guitarra-crate-gx-15r-15-w-usado-1vbry/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "386729302",
-      "name": "GUITARRA ELECTRICA VINTAGE V100 ICON LES PAUL CHERRY SUNBURST *USADO*",
-      "price": "$749.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-vintage-v100-icon-les-paul-cherry-sunburst-usado-1moie/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "386330553",
       "name": "SISTEMA INALAMBRICO PARA INSTRUMENTO AKG WMS420 *USADO*",
       "price": "$395.000,00",
@@ -72,6 +60,18 @@
       "name": "PEDALERA DE GUITARRA FLAMMA FX50 NARANJA *USADO*",
       "price": "$49.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/pedalera-de-guitarra-flamma-fx50-naranja-usado-1limb/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "385842712",
+      "name": "FUENTE T-REX FUEL TANK CHAMELEON *USADO*",
+      "price": "$254.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/fuente-t-rex-fuel-tank-chameleon-usado-1vuf4/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "385841375",
+      "name": "AMPLIFICADOR IBANEZ TBX15 15 WATTS *USADO*",
+      "price": "$174.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/amplificador-ibanez-tbx15-15-watts-usado-c4vid/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
