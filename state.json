@@ -44,12 +44,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-de-guitarra-dsm-humboldt-silver-linings-preamp-usado-nlsu6/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "386329392",
-      "name": "CAJA DE BAJO MARSHALL MBC410 600W *USADO*",
-      "price": "$499.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/caja-de-bajo-marshall-mbc410-600w-usado-iloxi/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "386328647",
       "name": "PEDALERA DE GUITARRA FLAMMA FX50 NARANJA *USADO*",
       "price": "$49.000,00",
@@ -72,6 +66,12 @@
       "name": "PEDAL VOX SATCHURATOR DISTORSION *USADO*",
       "price": "$125.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/pedal-vox-satchurator-distorsion-usado-12jbu/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "385794784",
+      "name": "PEDAL LINE 6 POD EXPRESS *USADO*",
+      "price": "$255.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-line-6-pod-express-usado-1a251/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
