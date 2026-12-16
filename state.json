@@ -26,12 +26,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-wah-dunlop-cry-baby-gcb95-usado-cp4qr/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "386951711",
-      "name": "PEDALERA DE GUITARRA LINE 6 M5 STOMPBOX MODELER *USADO*",
-      "price": "$209.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedalera-de-guitarra-line-6-m5-stompbox-modeler-usado-1jy0h/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "386806958",
       "name": "AMPLIFICADOR DE GUITARRA CRATE GX-15R 15 W *USADO*",
       "price": "$154.000,00",
@@ -50,12 +44,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-de-guitarra-dsm-humboldt-silver-linings-preamp-usado-nlsu6/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "386328647",
-      "name": "PEDALERA DE GUITARRA FLAMMA FX50 NARANJA *USADO*",
-      "price": "$49.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedalera-de-guitarra-flamma-fx50-naranja-usado-1limb/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "385842712",
       "name": "FUENTE T-REX FUEL TANK CHAMELEON *USADO*",
       "price": "$254.000,00",
@@ -72,6 +60,18 @@
       "name": "PEDAL VOX SATCHURATOR DISTORSION *USADO*",
       "price": "$125.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/pedal-vox-satchurator-distorsion-usado-12jbu/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "385794784",
+      "name": "PEDAL LINE 6 POD EXPRESS *USADO*",
+      "price": "$255.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-line-6-pod-express-usado-1a251/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "385793393",
+      "name": "PEDALERA MULTIEFECTO LINE 6 POD EXPRESS *USADO*",
+      "price": "$255.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedalera-multiefecto-line-6-pod-express-usado-1d8hj/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
