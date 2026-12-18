@@ -20,12 +20,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrocriolla-texas-cg-30c-natural-usado-1mjou/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "388695097",
-      "name": "GUITARRA ELECTRICA IBANEZ ARTCORE AS73 TOBACCO BROWN *USADO*",
-      "price": "$799.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-ibanez-artcore-as73-tobacco-brown-usado-1lgog/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "388694409",
       "name": "PEDAL BOSS BASS COMP BC-1X PARA BAJO *USADO*",
       "price": "$369.000,00",
@@ -50,12 +44,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-darkglass-microtubes-b3k-para-bajo-usado-sfwtc/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "388691768",
-      "name": "PEDAL ELECTRO-HARMONIX METAL MUFF WITH TOP BOOST *USADO*",
-      "price": "$99.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedal-electro-harmonix-metal-muff-with-top-boost-usado-1mbwr/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "388690458",
       "name": "PEDAL ROSS ANALOG CHORUS CHR-504 *USADO*",
       "price": "$54.000,00",
@@ -72,6 +60,18 @@
       "name": "PEDAL PREAMP DARKGLASS MICROTUBES INFINITY PARA BAJO *USADO*",
       "price": "$795.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/pedal-preamp-darkglass-microtubes-infinity-para-bajo-usado-1w8rp/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "388007686",
+      "name": "PEDAL AFINADOR VALETON CORAL TUNER *USADO*",
+      "price": "$44.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-afinador-valeton-coral-tuner-usado-1j43h/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "388006873",
+      "name": "PEDAL DISTORSION DEMON FX METAL BOOST *USADO*",
+      "price": "$50.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-distorsion-demon-fx-metal-boost-usado-uzdd2/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
