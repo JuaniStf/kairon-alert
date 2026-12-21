@@ -20,12 +20,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-boss-bass-comp-bc-1x-para-bajo-usado-74py1/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "388694038",
-      "name": "PEDAL ELECTRO-HARMONIX NEXT STEP CRYING TONE WAH *USADO*",
-      "price": "$105.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedal-electro-harmonix-next-step-crying-tone-wah-usado-ke5f6/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "388693129",
       "name": "PEDAL MXR BASS OCTAVE DELUXE PARA BAJO *USADO*",
       "price": "$219.000,00",
@@ -50,6 +44,12 @@
       "url": "https://www.kaironmusic.com.ar/productos/amplificador-guitarra-vox-pathfinder-10-usado-c5ij5/?entry_path=category&entry_category_id=39756536"
     },
     {
+      "id": "388008066",
+      "name": "GUITARRA ELECTRICA SPIRA X-400 MWH *USADO*",
+      "price": "$655.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-spira-x-400-mwh-usado-15ixu/?entry_path=category&entry_category_id=39756536"
+    },
+    {
       "id": "388007686",
       "name": "PEDAL AFINADOR VALETON CORAL TUNER *USADO*",
       "price": "$44.000,00",
@@ -68,10 +68,10 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedal-amt-o-drive-sim-orange-overdrive-usado-x27s2/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "388004920",
-      "name": "PEDALERA MULTIEFECTOS FLAMMA FX150 BLUE *USADO*",
-      "price": "$365.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedalera-multiefectos-flamma-fx150-blue-usado-1hn92/?entry_path=category&entry_category_id=39756536"
+      "id": "386957907",
+      "name": "PEDAL T-REX SUSTAINER *USADO*",
+      "price": "$124.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-t-rex-sustainer-usado-84tfq/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
