@@ -2,12 +2,6 @@
   "initialized": true,
   "products": [
     {
-      "id": "388696097",
-      "name": "GUITARRA ELECTROCRIOLLA GODIN MULTIAC ACS-SA *USADO*",
-      "price": "$2.899.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrocriolla-godin-multiac-acs-sa-usado-yuu41/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "388695360",
       "name": "GUITARRA ELECTROCRIOLLA TEXAS CG-30C NATURAL *USADO*",
       "price": "$249.000,00",
@@ -72,6 +66,12 @@
       "name": "SISTEMA INALAMBRICO PARA INSTRUMENTO AKG WMS420 *USADO*",
       "price": "$395.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/sistema-inalambrico-para-instrumento-akg-wms420-usado-p6jlp/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "386329919",
+      "name": "PEDAL DE GUITARRA DSM & HUMBOLDT SILVER LININGS PREAMP *USADO*",
+      "price": "$324.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-de-guitarra-dsm-humboldt-silver-linings-preamp-usado-nlsu6/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
