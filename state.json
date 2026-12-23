@@ -44,12 +44,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedalera-digitech-harmonyman-intelligent-pitch-shifter-usado-g7zyh/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "389251084",
-      "name": "PEDALERA DE GUITARRA LINE 6 POD GO *USADO*",
-      "price": "$789.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedalera-de-guitarra-line-6-pod-go-usado-m1xnm/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "389250697",
       "name": "AMPLIFICADOR DE GUITARRA LANEY LX12 12W *USADO*",
       "price": "$155.000,00",
@@ -72,6 +66,12 @@
       "name": "AFINADOR Y METRONOMO BOSS TU-80 *USADO*",
       "price": "$33.000,00",
       "url": "https://www.kaironmusic.com.ar/productos/afinador-y-metronomo-boss-tu-80-usado-1qcqo/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "389249348",
+      "name": "PEDAL RADIAL TONEBONE TRIMODE EQ Y DISTORSION *USADO*",
+      "price": "$285.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-radial-tonebone-trimode-eq-y-distorsion-usado-1k7cm/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
