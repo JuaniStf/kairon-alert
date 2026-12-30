@@ -2,12 +2,6 @@
   "initialized": true,
   "products": [
     {
-      "id": "390604479",
-      "name": "GUITARRA ELECTRICA JACKSON JS12 DINKY BLACK *USADO*",
-      "price": "$379.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/guitarra-electrica-jackson-js12-dinky-black-usado-r5q78/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "390602722",
       "name": "BAJO SDGR BY IBANEZ NATURAL 6 CUERDAS *USADO*",
       "price": "$799.000,00",
@@ -44,12 +38,6 @@
       "url": "https://www.kaironmusic.com.ar/productos/amplificador-de-guitarra-ibanez-tone-blaster-tb15r-usado-6krx0/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "390164289",
-      "name": "PEDAL DR. GREEN THE WAITING ROOM DELAY *USADO*",
-      "price": "$105.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/pedal-dr-green-the-waiting-room-delay-usado-tkgxz/?entry_path=category&entry_category_id=39756536"
-    },
-    {
       "id": "390163747",
       "name": "SOPORTE RMV ROAD HI HAT *USADO*",
       "price": "$45.000,00",
@@ -62,16 +50,28 @@
       "url": "https://www.kaironmusic.com.ar/productos/pedalera-prisma-midi-42-footswitch-con-pedal-de-expresion-usado-czrx1/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "390097124",
-      "name": "AMPLIFICADOR DE GUITARRA LANEY GC120C 2X12 *USADO*",
-      "price": "$499.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/amplificador-de-guitarra-laney-gc120c-2x12-usado-1a8ul/?entry_path=category&entry_category_id=39756536"
+      "id": "390097011",
+      "name": "PEDALERA NUX MG-300 *USADO*",
+      "price": "$195.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedalera-nux-mg-300-usado-14yat/?entry_path=category&entry_category_id=39756536"
     },
     {
-      "id": "390097116",
-      "name": "AMPLIFICADOR VOX VT80+ VALVETRONIX + FOOTSWITCH *USADO*",
-      "price": "$499.000,00",
-      "url": "https://www.kaironmusic.com.ar/productos/amplificador-vox-vt80-valvetronix-footswitch-usado-c1de1/?entry_path=category&entry_category_id=39756536"
+      "id": "390097000",
+      "name": "PEDALERA DE GUITARRA FLAMMA FX150 *USADO*",
+      "price": "$365.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedalera-de-guitarra-flamma-fx150-usado-drsp6/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "390096980",
+      "name": "PEDAL KEELEY BASSIST LIMITING AMPLIFIER *USADO*",
+      "price": "$250.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-keeley-bassist-limiting-amplifier-usado-1fzi6/?entry_path=category&entry_category_id=39756536"
+    },
+    {
+      "id": "390096760",
+      "name": "PEDAL DARKGLASS HARMONIC BOOSTER PREAMP *USADO*",
+      "price": "$249.000,00",
+      "url": "https://www.kaironmusic.com.ar/productos/pedal-darkglass-harmonic-booster-preamp-usado-1hulp/?entry_path=category&entry_category_id=39756536"
     }
   ]
 }
